@@ -1843,14 +1843,19 @@
   },
   {
    "date": "2026-12-17",
+   "level": 1,
+   "count": 4
+  },
+  {
+   "date": "2026-12-18",
    "level": 0,
    "count": 0
   }
  ],
  "stats": {
-  "total": 800,
-  "current_streak": 73,
-  "longest_streak": 73,
+  "total": 804,
+  "current_streak": 74,
+  "longest_streak": 74,
   "best_day": {
    "date": "2026-09-30",
    "count": 37
@@ -1868,7 +1873,7 @@
    "2026-09": 170,
    "2026-10": 215,
    "2026-11": 161,
-   "2026-12": 129
+   "2026-12": 133
   }
  }
 }
